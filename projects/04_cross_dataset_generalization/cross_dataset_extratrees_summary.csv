@@ -1,0 +1,7 @@
+,accuracy,accuracy,balanced_accuracy,balanced_accuracy,macro_f1,macro_f1,squat_correct_recall,squat_correct_recall,squat_error_recall,squat_error_recall,correct_to_error,correct_to_error,error_to_correct,error_to_correct
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+experiment,,,,,,,,,,,,,,
+E1_KneE-PAD_only,0.92081,0.019713,0.924234,0.019195,0.922975,0.019011,0.906604,0.042621,0.843013,0.051598,4.95,2.258901,8.55,2.781045
+E2_PHYTMO_subject_held_out,0.804741,0.092112,0.809661,0.096109,0.796764,0.107211,0.717576,0.322677,0.943333,0.087876,3.0,3.316625,0.6,0.894427
+E3_combined_train,0.893909,0.023264,0.887175,0.027582,0.892561,0.025074,0.856604,0.042146,0.841195,0.053463,7.6,2.233713,8.65,2.888726
+E4_balanced_combined_train,0.898932,0.020243,0.89415,0.02274,0.898526,0.020939,0.869811,0.045357,0.836582,0.050267,6.9,2.403944,8.9,2.712544

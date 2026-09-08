@@ -1,0 +1,25 @@
+{
+  "KneE_PAD_records": 1989,
+  "PHYTMO_records": 338,
+  "fixed_sensor_pair": [
+    0,
+    2
+  ],
+  "KneE_PAD_sensor_blocks": "raw blocks 0 and 2, six channels each, Acc XYZ then Gyro XYZ",
+  "PHYTMO_sensors": "left thigh + left shin CSVs, Acc XYZ then Gyro XYZ",
+  "PHYTMO_label_mapping": {
+    "SQT/performance0": 0,
+    "SQT/performance1": 1,
+    "KFE/performance0": 2,
+    "KFE/performance1": 3
+  },
+  "PHYTMO_mapping_note": "proxy mapping; not asserted identical to KneE-PAD clinical labels",
+  "KneE_PAD_fs": 148.14814814814815,
+  "PHYTMO_fs": 100.0,
+  "window_seconds": 2,
+  "stride_seconds": 0.25,
+  "classifier": "ExtraTrees n_estimators=80, min_samples_leaf=2, class_weight=balanced",
+  "feature_selection": "median imputation and SelectKBest(k=min(120,d)) fit only on each training partition",
+  "aggregation": "mean window probability at trial level",
+  "folds": "RepeatedStratifiedKFold 10x2, seed 20260828"
+}

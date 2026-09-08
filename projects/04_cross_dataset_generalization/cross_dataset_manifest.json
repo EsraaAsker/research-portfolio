@@ -1,0 +1,23 @@
+{
+  "KneE_PAD_records": 1989,
+  "PHYTMO_records": 338,
+  "PHYTMO_exercises": [
+    "SQT",
+    "KFE"
+  ],
+  "mapping": {
+    "SQT0": 0,
+    "SQT1": 1,
+    "KFE0": 2,
+    "KFE1": 3
+  },
+  "sample_rate_hz": 100,
+  "window_samples": 200,
+  "stride_samples": 25,
+  "architectures": [
+    "1D-CNN",
+    "CNN-BiLSTM",
+    "Small-Temporal-Transformer"
+  ],
+  "epochs": 3
+}

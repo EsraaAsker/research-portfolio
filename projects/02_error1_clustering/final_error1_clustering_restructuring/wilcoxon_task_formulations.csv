@@ -1,0 +1,10 @@
+comparison,metric,W,p_value
+original_3class_vs_correct_error12,accuracy,54.0,0.4655879282913903
+original_3class_vs_correct_error12,balanced_accuracy,30.0,0.00365447998046875
+original_3class_vs_correct_error12,macro_f1,66.0,0.15364646911621094
+original_3class_vs_correct1_error2,accuracy,0.0,8.499170950800699e-05
+original_3class_vs_correct1_error2,balanced_accuracy,3.0,9.5367431640625e-06
+original_3class_vs_correct1_error2,macro_f1,0.0,1.9073486328125e-06
+original_3class_vs_correct_vs_error2_excluding_error1,accuracy,0.0,8.819870204194453e-05
+original_3class_vs_correct_vs_error2_excluding_error1,balanced_accuracy,0.0,8.844915021211901e-05
+original_3class_vs_correct_vs_error2_excluding_error1,macro_f1,0.0,1.9073486328125e-06

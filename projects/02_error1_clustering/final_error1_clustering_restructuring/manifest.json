@@ -1,0 +1,16 @@
+{
+  "protocol": "20 fixed trial-held-out stratified folds; all grouping definitions pre-registered; clustering fit only on training trials; no samples deleted; raw labels unchanged",
+  "input": "/home/ubuntu/work/final_raw_windows/raw_generic_window_features_2p0s.csv",
+  "n_trials": 1058,
+  "class_counts": {
+    "0": 523,
+    "1": 269,
+    "2": 266
+  },
+  "tasks": [
+    "original_3class",
+    "correct_error12",
+    "correct1_error2",
+    "correct_vs_error2_excluding_error1"
+  ]
+}

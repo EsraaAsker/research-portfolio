@@ -1,0 +1,22 @@
+{
+  "fixed_sensor_pair": [
+    0,
+    2
+  ],
+  "window_seconds": 2,
+  "stride_seconds": 0.25,
+  "classifier": "same ExtraTrees",
+  "outer_folds": 20,
+  "fold_seed": 20260828,
+  "cohort_records": 1989,
+  "feature_selection": "median imputation and SelectKBest fit within each outer training fold",
+  "representations": [
+    "raw",
+    "kinematic",
+    "relative_coordination",
+    "trajectory_shape",
+    "frequency",
+    "best_combination"
+  ],
+  "aggregation": "mean probability at Trial level"
+}

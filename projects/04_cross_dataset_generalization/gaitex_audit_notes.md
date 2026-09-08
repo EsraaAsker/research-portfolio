@@ -1,0 +1,5 @@
+## Official Zenodo verification
+
+The supplied all-version DOI resolves to the GAITEX record https://zenodo.org/records/15729056 (published June 24, 2025, version 1.0.0; the all-versions DOI is 10.5281/zenodo.15729055). The public archive is a single data.zip of approximately 17.7 GB, licensed CC BY 4.0. The record description confirms raw data from nine IMUs, 35 optical markers, detailed movement-quality annotations, and timestamped segmentations. The related data-paper DOI shown by Zenodo is 10.5281/zenodo.15792584. The repository is too large for blind download; audit should first use metadata/preview or a targeted archive-range/listing strategy.
+
+The Nature paper confirms 19 healthy participants, nine Xsens MTw Awinda IMUs sampled at 100 Hz, two physiotherapeutic tasks (resisted dorsiflexion and resisted gait simulation) with one correct and three intentionally incorrect variants, treadmill walking with and without a knee orthosis, and video-derived repetition boundaries. It states that raw and segment-aligned processed IMU data, movement-quality ratings, and timestamped segmentations are provided.

@@ -1,0 +1,9 @@
+metadata entries 73 raw imu entries 73 timestamps 73
+subjects 19 ['austra', 'darryl', 'elodie', 'erna', 'etsuko', 'gregers', 'hamit', 'hans', 'julia', 'jung-hee', 'katee', 'latifah', 'laurel', 'marquise', 'neves', 'rehema', 'rushda', 'yaxkin', 'ziri']
+metadata task counts Counter({'rd': 19, 'gwo': 18, 'ng': 18, 'rgs': 18})
+raw task counts Counter({'rd': 19, 'gwo': 18, 'ng': 18, 'rgs': 18})
+timestamps task counts Counter({'rd': 19, 'gwo': 18, 'ng': 18, 'rgs': 18})
+raw names ['xsens_imu_data']
+paths sample ['data/austra/gwo/metadata_austra_gwo.json', 'data/austra/gwo/timestamps_austra_gwo.csv', 'data/austra/gwo/xsens_imu_data_austra_gwo.csv', 'data/austra/gwo/xsens_imu_data_segment_registered_austra_gwo.csv', 'data/austra/ng/metadata_austra_ng.json']
+metadata keys ['start_ts', 'scaling', 'inverse_kinematics']
+inverse kinematics map [('toes_r', 'XSens_Hand_Right'), ('calcn_l', 'XSens_Foot_Left'), ('calcn_r', 'XSens_Foot_Right'), ('tibia_r', 'XSens_LowerLeg_Right'), ('tibia_l', 'XSens_LowerLeg_Left'), ('femur_r', 'XSens_UpperLeg_Right'), ('femur_l', 'XSens_UpperLeg_Left'), ('pelvis', 'XSens_Pelvis'), ('torso', 'XSens_Sternum')]
