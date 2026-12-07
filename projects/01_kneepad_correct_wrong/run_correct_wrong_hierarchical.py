@@ -1,3 +1,6 @@
+import os
+_ROOT = os.environ.get('KNEEPAD_ROOT', 'kneepad_project')
+_WORK = os.environ.get('KNEEPAD_WORK', 'work')
 import os, json, warnings
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -15,7 +18,7 @@ try:
 except Exception:
     HAS_XGB=False
 
-BASE=Path('/home/ubuntu/work')
+BASE=Path(_WORK)
 FEAT=BASE/'true_trial_window_results/window_features_no_aug.csv'
 FOLDS=BASE/'main_trial_window_pipeline/fold_assignments.csv'
 OUT=BASE/'correct_wrong_hierarchical_results'; OUT.mkdir(exist_ok=True)
