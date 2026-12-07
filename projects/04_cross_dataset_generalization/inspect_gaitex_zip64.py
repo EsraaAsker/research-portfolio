@@ -1,3 +1,6 @@
+import os
+_ROOT = os.environ.get('KNEEPAD_ROOT', 'kneepad_project')
+_WORK = os.environ.get('KNEEPAD_WORK', 'work')
 from pathlib import Path
 import requests,struct
 url='https://zenodo.org/api/records/15729056/files/data.zip/content'; total=17660082002; n=32*1024*1024; start=total-n
@@ -23,4 +26,4 @@ while cs<end and d[cs:cs+4]==b'PK\x01\x02':
     cs+=46+fnlen+exlen+com
 print('target rows',len(rows))
 for r in rows[:80]: print(r)
-Path('/home/ubuntu/kneepad_project/reports/gaitex_zip64_target_inventory.txt').write_text('\n'.join(map(str,rows)),encoding='utf-8')
+Path(_ROOT + '/reports/gaitex_zip64_target_inventory.txt').write_text('\n'.join(map(str,rows)),encoding='utf-8')
