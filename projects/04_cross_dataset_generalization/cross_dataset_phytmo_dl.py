@@ -1,3 +1,6 @@
+import os
+_ROOT = os.environ.get('KNEEPAD_ROOT', 'kneepad_project')
+_WORK = os.environ.get('KNEEPAD_WORK', 'work')
 from pathlib import Path
 import re,json,random,math
 import numpy as np,pandas as pd
@@ -6,7 +9,7 @@ from sklearn.metrics import accuracy_score,balanced_accuracy_score,f1_score,conf
 import torch
 from torch import nn
 from torch.utils.data import Dataset,DataLoader
-ROOT=Path('/home/ubuntu/kneepad_project');KDATA=ROOT/'data/extracted/dataset';PDATA=ROOT/'data/phytmo/extracted/inertial/lower';O=ROOT/'reports';O.mkdir(exist_ok=True)
+ROOT=Path(_ROOT);KDATA=ROOT/'data/extracted/dataset';PDATA=ROOT/'data/phytmo/extracted/inertial/lower';O=ROOT/'reports';O.mkdir(exist_ok=True)
 SEED=20260829;random.seed(SEED);np.random.seed(SEED);torch.manual_seed(SEED);torch.set_num_threads(4);FS=100;WIN=200;STEP=25;EPOCHS=3;BATCH=128
 # PHYTMO harmonization: SQT0/1 -> KneE-PAD Squat Correct/Error; KFE0/1 -> Extension Correct/Error proxy.
 # This is an exercise-family proxy, not a claim of identical clinical protocol.
