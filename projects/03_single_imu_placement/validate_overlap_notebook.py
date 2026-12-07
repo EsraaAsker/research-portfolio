@@ -1,6 +1,9 @@
+import os
+_ROOT = os.environ.get('KNEEPAD_ROOT', 'kneepad_project')
+_WORK = os.environ.get('KNEEPAD_WORK', 'work')
 import json, ast
 from pathlib import Path
-p=Path('/home/ubuntu/work/KneE_PAD_Overlap_Error1_Final_SelfContained.ipynb')
+p=Path(_WORK + '/KneE_PAD_Overlap_Error1_Final_SelfContained.ipynb')
 nb=json.loads(p.read_text(encoding='utf-8'))
 assert nb.get('nbformat')==4
 errs=[]
