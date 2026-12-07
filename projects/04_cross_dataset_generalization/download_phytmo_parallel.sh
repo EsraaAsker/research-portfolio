@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 URL='https://zenodo.org/api/records/6319979/files/PHYTMO.zip/content'
-OUT='/home/ubuntu/kneepad_project/data/phytmo/raw'
+OUT="${KNEEPAD_ROOT:-kneepad_project}/data/phytmo/raw'
 SIZE=3694420037
 N=12
 mkdir -p "$OUT/parts"
