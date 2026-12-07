@@ -1,5 +1,7 @@
 # Master's Project Work — Practical ML Projects
 
+![tests](https://github.com/EsraaAsker/research-portfolio/actions/workflows/tests.yml/badge.svg)
+
 A collection of the practical machine-learning projects developed during the master's work. This repository intentionally excludes the academic manuscript, paper layout files, and publication-only tables. It focuses on code, notebooks, dataset audits, derived metrics, and reproducible project workflows.
 
 ## Projects
